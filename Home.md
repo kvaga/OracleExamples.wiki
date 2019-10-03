@@ -1,0 +1,3 @@
+# Gather statistics
+## Stale statistic
+SELECT STALE_STATS FROM ALL_TAB_STATISTICS WHERE TABLE_NAME = 'TMP_ALL_OBJECTS'
